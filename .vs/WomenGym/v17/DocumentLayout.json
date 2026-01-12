@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\II novbe\\source\\repos\\WomenGym\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39AAD0F1-1395-4BF6-9D73-0BDAD9AC10EA}|WomenGym\\WomenGym.csproj|c:\\users\\ii novbe\\source\\repos\\womengym\\womengym\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39AAD0F1-1395-4BF6-9D73-0BDAD9AC10EA}|WomenGym\\WomenGym.csproj|solutionrelative:womengym\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39AAD0F1-1395-4BF6-9D73-0BDAD9AC10EA}|WomenGym\\WomenGym.csproj|c:\\users\\ii novbe\\source\\repos\\womengym\\womengym\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39AAD0F1-1395-4BF6-9D73-0BDAD9AC10EA}|WomenGym\\WomenGym.csproj|solutionrelative:womengym\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39AAD0F1-1395-4BF6-9D73-0BDAD9AC10EA}|WomenGym\\WomenGym.csproj|c:\\users\\ii novbe\\source\\repos\\womengym\\womengym\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{39AAD0F1-1395-4BF6-9D73-0BDAD9AC10EA}|WomenGym\\WomenGym.csproj|solutionrelative:womengym\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\source\\repos\\WomenGym\\WomenGym\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WomenGym\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\II novbe\\source\\repos\\WomenGym\\WomenGym\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WomenGym\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T09:30:19.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\II novbe\\source\\repos\\WomenGym\\WomenGym\\Program.cs",
+              "RelativeDocumentMoniker": "WomenGym\\Program.cs",
+              "ToolTip": "C:\\Users\\II novbe\\source\\repos\\WomenGym\\WomenGym\\Program.cs",
+              "RelativeToolTip": "WomenGym\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T09:30:11.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\II novbe\\source\\repos\\WomenGym\\WomenGym\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WomenGym\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\II novbe\\source\\repos\\WomenGym\\WomenGym\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "WomenGym\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-12T09:30:00.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
